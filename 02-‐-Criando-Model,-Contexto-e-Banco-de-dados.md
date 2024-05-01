@@ -26,4 +26,4 @@
 
 # Configurar o Startup (para configurar nosso contexto e nossa conexão)
 
-
+https://cursos.alura.com.br/forum/topico-arquivo-startup-nao-foi-criado-218790
